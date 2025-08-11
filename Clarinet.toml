@@ -1,0 +1,13 @@
+[project]
+name = "warung-loyalty-token"
+version = "1.0.0"
+description = "WARUNG Loyalty Token — simple fungible token for small shop loyalty points (mint, transfer, burn, get-balance)."
+
+[contracts.warung-loyalty-token]
+path = "contracts/warung-loyalty-token.clar"
+clarity_version = 2
+epoch = 2.4
+
+[repl]
+costs_version = 2
+parser_version = 2
